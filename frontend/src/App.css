@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+#root {
+    --interFont: 'Inter', sans-serif;
+    --montserratFont: 'Montserrat', sans-serif;
+
+    --regularWeight: 400;
+    --mediumWeight: 500;
+    --semiBoldWeight: 600;
+    --boldWeight: 700;
+
+    --blackColor: #000000;
+    --accentColor: #F54444FF;
+    --hoverColor: #FF6767;
+
+    --backgordColor: #F5F8FF;
+
+
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--backgordColor);
+}

@@ -1,0 +1,111 @@
+.header {
+    background-color: #F8F8F8;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+
+    max-width: 100%;
+    max-height: 100px;
+
+    padding: 12px 40px;
+    gap: 30px;
+
+}
+
+.title {
+    font-size: 32px;
+    font-family: var(--interFont);
+    font-weight: var(--semiBoldWeight);
+    color: var(--blackColor);
+}
+
+.titleAccent {
+    color: var(--accentColor);
+}
+
+.searchMenu {
+    display: flex;
+    justify-content: center;
+    padding-left: 150px;
+}
+
+form {
+    display: flex;
+    overflow: hidden;
+    align-items: center;
+    border-radius: 10px;
+
+    background: #fff;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+
+    transition: box-shadow 0.3s ease;
+}
+
+form:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.searchInput {
+    flex: 1;
+    border: none;
+    outline: none;
+
+    width: 695px;
+    height: 34px;
+
+    color: #A1A3AB;
+    font-size: 12px;
+    font-family: var(--montserratFont);
+    font-weight: var(--semiBoldWeight);
+
+    padding-left: 15px;
+}
+
+.searchButton {
+    width: 36px;
+    height: 36px;
+
+    border-radius: 10px;
+}
+
+.buttonsMenu {
+    padding-left: 150px;
+    display: flex;
+    gap: 15px;
+}
+
+.dateMenu {
+    text-align: left;
+    line-height: 0.5;
+}
+
+.weekDay {
+    color: var(--blackColor);
+    font-family: var(--interFont);
+    font-weight: var(--mediumWeight);
+    font-size: 15px;
+}
+
+.dateTime {
+    color: #3ABEFF;
+    font-family: var(--interFont);
+    font-weight: var(--mediumWeight);
+    font-size: 14px;
+}
+
+button {
+    width: 34px;
+    height: 34px;
+
+    border: none;
+    border-radius: 5px;
+    background-color: var(--accentColor);
+
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: var(--hoverColor);
+}
